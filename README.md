@@ -136,5 +136,5 @@ Ouvrez `dashboard/portfolio_risk.pbix` dans Power BI Desktop et actualisez les d
 
 ## Auteur
 
-**Votre Prénom NOM** — Étudiant(e) en recherche d'alternance Data Analyst / Data Engineer / Data Scientist  
-[LinkedIn](https://www.linkedin.com/in/votre-profil) • [Portfolio / GitHub](https://github.com/votre-pseudo)
+**Turpal Djabrailov** — Étudiant(e) en recherche d'alternance Data Analyst / Data Engineer / Data Scientist  
+[LinkedIn](https://www.linkedin.com/in/djabrailovturpal/) • [Portfolio / GitHub](https://github.com/Badborz95)
